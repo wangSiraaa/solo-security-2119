@@ -29,6 +29,7 @@ python3 -m reviewdesk.cli demo
 - 独立把新版词表 `school-promised-modern-2.2.0.json` 加入已安装教室。
 - 启动又断开模拟接收柜，完成旧词号离线验收。
 - 演练三个反向案例：偷换实际入口、恢复实现后撤走目标词表、本地答案正确但兼容层外传待查词。
+- 运行跨班借机与旧练习迁接演练（见下节），产出 `review-desk/reports/loan-*.json`。
 - 输出机器报告 `review-desk/reports/final-report.json` 和人读报告 `review-desk/reports/final-report.md`。
 
 学校实际安装的是千字社包；碧荷社路线也会生成 `dist/bihe-sealed-review-1.0.0.tar.gz`，供复核“原样组件背书可继承到哪一个哈希边界”。
@@ -59,6 +60,23 @@ cd classrooms/xian-ge-room-01
 ./ww lookup 1004 --human       # 2.2.0 新增且带旧词号
 ./ww lookup W-NEW-017 --mode old-id
 # status=contract_error：新版专用号不在旧词号调用契约内
+```
+
+## 跨班借机与旧练习迁接
+
+同一个学生在原教室有旧词号练习，要跨班借一台读卡器续做。复核台会：
+
+- 沿真实安装、随包契约与已承诺旧号，对该学生两项旧练习给出**迁接适用单**：只有实际调用的词表仍把同一数字解析成**原来的词义**，才算可重开；数字看似一样但已被换义的（演练用 `lab/fixtures/same-number-different-meaning/`），旧练习内容不得归给新定义。
+- 由借机柜掌管学员同意、移机/归还预约与当前机位实际离线能力；条件齐全才交出一台真借机，移机证明不含任何学员原文；缺条件则保留挂单供退还。
+- 提供两套迁接方案：模式A在借机内封入可重开旧义的最小词表、空白练习框与仅存词号/步序/完成标记的进度片（本人另许可），本人离线续练并在归还时查回封袋；模式B让认可两版的目教室在学员跨班许可下按次重放同样的进度，借机只带最小引用。
+- 演练两班争唯一旧义读机、中途联络不通一小段：展示实际读回的是哪份、原文是否离开授权范围、哪项课改期。
+
+详见 `review-desk/reports/loan-migration-report.json`、`loan-case-*.json`、`loan-drill-two-classes.json`、`loan-transfer-modes.json`。
+
+单元测试覆盖进度片不带原文、同号异义拒绝重开、缺同意/缺离线能力扣件等行为：
+
+```sh
+python3 -m unittest discover -s tests
 ```
 
 ## 查询模拟接收柜

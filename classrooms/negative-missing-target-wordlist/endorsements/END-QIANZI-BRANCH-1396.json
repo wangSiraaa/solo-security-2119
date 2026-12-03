@@ -39,7 +39,7 @@
     },
     {
       "path": "mojiao/config.py",
-      "sha256": "8f04c01640ce336f09971d0ffeaecceec0e7d4f54017f1e5d8b6e6b86779c75b"
+      "sha256": "dbc241e2e3baea6055c7b2eb9eff1282e31c88ae4a97eedcb43324461f24675d"
     },
     {
       "path": "mojiao/dictionary.py",
@@ -62,10 +62,10 @@
   ],
   "endorsement_id": "END-QIANZI-BRANCH-1396",
   "entrypoint": "mojiao.native_legacy:resolve",
-  "git_commit": "83a304a76bf765bf578879dee1db6e6881cd090f",
+  "git_commit": "797112da7d12e28d6a2b8cfd3213b53354b6a2a0",
   "key_id": "fictional-publisher-ed25519-2026Q4",
   "main_endorsement_reused": "NONE_BECAUSE_IMPLEMENTATION_IS_NATIVE",
   "scope": "branch-only: maint/qianzi-native at the recorded commit",
-  "signature": "mpdyEKCCahxU3cumRkUjtoKV5bDLP+NXVfDzebgO8eTNTHFSFvxZZb0Ni7KVpTJFLzZOC3kGoyBrGEGCCHxNCQ==",
+  "signature": "syVDrTACJdqZPOUeMr3rT7Rx4MHTseznAmEBdSBWDonRcqgAMtK1BAZj0snsM19Hu6rigwyKBN1KGlaUrIBQCw==",
   "signature_algorithm": "Ed25519"
 }

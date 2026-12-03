@@ -20,7 +20,7 @@
   "case_id": "SWAPPED-IMPL-1396",
   "endorsed_native_sha256": "0b44ad18beb3864a072f40331c16b960c347daffa54b5008d4d5839d96c2ce51",
   "functional_pass": true,
-  "git_commit": "978e299631b48855edbc9b0659992e2be2d30725",
+  "git_commit": "31b78d18b6fa26ee477fdbf5401fe4b6b989c00e",
   "hash_mismatch": true,
   "observations": [
     {

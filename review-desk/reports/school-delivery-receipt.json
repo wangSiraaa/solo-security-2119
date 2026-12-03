@@ -1,5 +1,5 @@
 {
-  "archive_sha256": "9e8a32952dab2b2216061d0caf632e0b060cec56edb1bddfed08eee1b3a326a2",
+  "archive_sha256": "1caee18ce6e68f4dc8335acf4c232b790a8e7c09a8031aa083fa7a9106f2e0f4",
   "bundle_verify": {
     "ok": true,
     "returncode": 0,
@@ -20,7 +20,7 @@
   },
   "case_id": "SCHOOL-DELIVERY-1396",
   "classroom_id": "XIAN-GE-ROOM-01",
-  "disconnected_endpoint": "http://127.0.0.1:46019",
+  "disconnected_endpoint": "http://127.0.0.1:40805",
   "installed_path": "/workspace/classrooms/xian-ge-room-01",
   "key_id": "fictional-publisher-ed25519-2026Q4",
   "mock_service_started_then_disconnected": true,
@@ -102,7 +102,7 @@
     "1002",
     "1003"
   ],
-  "signature": "CdKLQ3ZItnNZvccwtvZgYQGb7MHQUYFL67QoIceFyR3kj6hhkXXWoUiiAVRnotJaCIiZo4RPgPghmd9aW4NpBw==",
+  "signature": "JpxHztdyiN1fP0z+tggTB084UNlTnYuy/dOPEIkzJfgFi6X39tgf7wVnplZEzfeuLzs8FG3O5TUL87hOePisDQ==",
   "signature_algorithm": "Ed25519",
   "verdict": "PASS_OFFLINE_ALL_PROMISED_LISTS"
 }

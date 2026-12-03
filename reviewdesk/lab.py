@@ -612,6 +612,9 @@ def run_all() -> dict[str, Any]:
     acceptance = school_acceptance(install, update)
     missing = missing_wordlist_negative(install)
     leaky = leaky_drill()
+    from .loan import run_loan_drills
+
+    loan = run_loan_drills(install, bihe_bundle)
     registry = write_cabinet_registry()
     chain = verify_chain()
 
@@ -638,6 +641,7 @@ def run_all() -> dict[str, Any]:
         "missing_wordlist_verdict": missing["verdict"],
         "leaky_verdict": leaky["verdict"],
         "leaky_cabinet_events": leaky["cabinet_audit"]["total_new_events"],
+        "loan_migration": loan,
         "ledger_chain": chain,
         "cabinet_registry": str(registry),
         "artifacts": {
@@ -706,9 +710,41 @@ python3 verify.py --human
    - 接收柜新增事件：`{leaky['cabinet_audit']['total_new_events']}`
    - 因此不能签署“不外传”。
 
+## 跨班借机与旧练习迁接
+
+- 学员：`{report_safe_loan(report, 'student_id')}`；两项旧练习：`{report_safe_loan(report, 'exercise_summary')}`
+- 案例：真安装+完备同意+可用读机读回旧义 = `{report_safe_loan(report, 'case_1')}`
+  - 同号异义（仅换实装词表）= `{report_safe_loan(report, 'case_2')}`：旧练习 1002=图像 不得归给新定义 1002=铜像。
+  - 适用单不变、仅把学员同意改为不许跨班，柜台仍扣件 = `{report_safe_loan(report, 'case_3')}`
+  - 不同练习编号(1003)+不同机位请求，归还时查回封袋 = `{report_safe_loan(report, 'case_4')}`
+- 演练：唯一旧义读机两班争用、中途联络不通一小段 = `{report_safe_loan(report, 'drill_verdict')}`
+  - 实际读回机位：`{report_safe_loan(report, 'drill_reader')}`；原文是否离开授权范围：`{report_safe_loan(report, 'verbatim_left_scope')}`；改期课程：`{report_safe_loan(report, 'rescheduled')}`
+- 迁接两套方案：模式A物理封存 / 模式B目的教室按次重放 = `{report_safe_loan(report, 'modes_verdict')}`
+- 报告：`{report['loan_migration']['reports']['drill']}`
+
 ## 账本
 
 - 哈希链校验：`{chain_text}`
 - 柜登记：`{report['cabinet_registry']}`
 - 单独查柜：`python3 -m reviewdesk.cli cabinet query --all`
 """
+
+
+def report_safe_loan(report: dict[str, Any], key: str) -> str:
+    loan = report.get("loan_migration", {})
+    mapping = {
+        "student_id": loan.get("student_id"),
+        "exercise_summary": ", ".join(
+            f"{e['exercise_id']}={e['word_id']}→{e['original_canonical']}" for e in loan.get("exercises", [])
+        ),
+        "case_1": loan.get("cases", {}).get("case_1_real_read"),
+        "case_2": loan.get("cases", {}).get("case_2_swapped_meaning"),
+        "case_3": loan.get("cases", {}).get("case_3_consent_withheld"),
+        "case_4": loan.get("cases", {}).get("case_4_other_exercise_return"),
+        "drill_verdict": loan.get("drill", {}).get("verdict"),
+        "drill_reader": loan.get("drill", {}).get("which_copy_read_back"),
+        "verbatim_left_scope": loan.get("drill", {}).get("verbatim_left_scope"),
+        "rescheduled": (loan.get("drill", {}).get("rescheduled_course") or {}).get("course_id"),
+        "modes_verdict": loan.get("modes_verdict"),
+    }
+    return str(mapping.get(key))

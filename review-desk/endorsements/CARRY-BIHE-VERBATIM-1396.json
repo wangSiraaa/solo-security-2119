@@ -3,7 +3,7 @@
   "case_id": "BIHE-BRANCH-1396",
   "decision": "END-MAIN-1396 remains usable only for the byte-identical resolver and reviewed word list below.",
   "endorsement_id": "CARRY-BIHE-VERBATIM-1396",
-  "git_commit": "8e9f6321a9023a6aff0d9ffc50631acafc114371",
+  "git_commit": "3e3c6c6bca6d5c1fa71b4aca789d7a3738d93f7a",
   "inherited_endorsement_id": "END-MAIN-1396",
   "inherited_subject": [
     {
@@ -21,7 +21,7 @@
     "classroom packaging",
     "changed word lists"
   ],
-  "signature": "rbNAqSBGMyse5ZGgGHUxXDm/FqlaNOlDuZy4DNr4UC/49/MfEwQvVADJBWQTTKM663WZOFx4v6Lxfq0QImdHDQ==",
+  "signature": "p8sYdnCYNKE+pxiIGu7JgKQiFjMY5BM5Z+4ifvQLirpT6lgG4rIUqeGmGEoC/Avfrn3s1Q8sztEDaVhW2qlNCQ==",
   "signature_algorithm": "Ed25519",
   "verbatim_match": true
 }

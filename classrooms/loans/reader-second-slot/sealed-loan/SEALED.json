@@ -1,0 +1,27 @@
+{
+  "contents_sha256": {
+    "blank-frame.json": "daf7e668c573fe97e306866ff06eb47b38ee8216adf1cb53b5f5b9ea099fc191",
+    "minimal-old-meaning.json": "d5b6b26d9e6d741f5b4e905071b61100dfb935dd8495cb817d63300e6b8a40c9",
+    "progress-slice.json": "3dd1e424d288f210402e0b9d2760f38103b1552277e4c72c5ad6c72e211be398"
+  },
+  "key_id": "fictional-publisher-ed25519-2026Q4",
+  "package_id": "LOAN-SEALED-S-1396",
+  "package_sha256": "58602ca03fed0a6bf38a8b4c285adb874d1eae92e66299a42ec9fd4f2d45877f",
+  "progress_slices": [
+    {
+      "completed_steps": [
+        1
+      ],
+      "exercise_id": "EX-1003-B",
+      "steps": [
+        1,
+        2
+      ],
+      "word_id": "1003"
+    }
+  ],
+  "reader_id": "reader-second-slot",
+  "signature": "PxOxQuA+XdL6uhESE4imRR1SwHxNlkrjuLY58+5C3bdGMAPG+1twFRhfY5+Cq3xMdWkcgWNbXc9tw7k/PZjhAQ==",
+  "signature_algorithm": "Ed25519",
+  "verbatim_present": false
+}

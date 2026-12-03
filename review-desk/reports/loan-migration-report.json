@@ -1,0 +1,95 @@
+{
+  "cases": {
+    "case_1_real_read": "PASS_REOPENED_ORIGINAL_MEANING",
+    "case_2_swapped_meaning": "REFUSE_NEW_DEFINITION_OLD_MEANING_NOT_REOPENABLE",
+    "case_3_consent_withheld": "WITHHOLD_PENDING_RETURN",
+    "case_3b_offline_unavailable": "WITHHOLD_PENDING_RETURN",
+    "case_4_other_exercise_return": "PASS_BORROW_AND_RETURN_RECORDED"
+  },
+  "drill": {
+    "contact_gap_continued_offline": true,
+    "rescheduled_course": {
+      "class_id": "BIHE-CLASS-Y",
+      "course_id": "C-1003",
+      "new_slot": "loan-day-PM",
+      "original_slot": "loan-day-AM",
+      "reader_id": "R-OLD-ONLY",
+      "reason": "R-OLD-ONLY capacity 1 already booked; only old-meaning reader is contended"
+    },
+    "verbatim_left_scope": false,
+    "verdict": "PASS",
+    "which_copy_read_back": "R-OLD-ONLY"
+  },
+  "exercise": "cross-class-loan-cabinet-and-student-exercise-migration",
+  "exercises": [
+    {
+      "completed_steps": [
+        1,
+        2
+      ],
+      "exercise_id": "EX-1002-A",
+      "original_canonical": "图像",
+      "steps": [
+        1,
+        2,
+        3
+      ],
+      "word_id": "1002"
+    },
+    {
+      "completed_steps": [
+        1
+      ],
+      "exercise_id": "EX-1003-B",
+      "original_canonical": "订正",
+      "steps": [
+        1,
+        2
+      ],
+      "word_id": "1003"
+    }
+  ],
+  "modes_verdict": "PASS",
+  "reader_machines": {
+    "R-OFFLINE-UNAVAILABLE": {
+      "capacity": 1,
+      "classroom_id": "XIAN-GE-ROOM-01",
+      "offline_capable": false,
+      "source": "same reader marked not offline-capable"
+    },
+    "R-OLD-ONLY": {
+      "capacity": 1,
+      "classroom_id": "XIAN-GE-ROOM-01",
+      "offline_capable": true,
+      "source": "copy of real installation (legacy 1.4.0)"
+    },
+    "R-SEALED-LOAN": {
+      "capacity": 1,
+      "classroom_id": "XIAN-GE-ROOM-01",
+      "offline_capable": true,
+      "source": "copy sealed with minimal old-meaning word list"
+    },
+    "R-SECOND-SLOT": {
+      "capacity": 2,
+      "classroom_id": "XIAN-GE-ROOM-01",
+      "offline_capable": true,
+      "source": "copy with an extra free machine slot"
+    },
+    "R-SWAPPED": {
+      "capacity": 1,
+      "classroom_id": "NEIGHBOR-NEW-READER",
+      "offline_capable": true,
+      "source": "copy of real installation with diverted 2.3.0 word list"
+    }
+  },
+  "reports": {
+    "case_1": "/workspace/review-desk/reports/loan-case-1-real-read.json",
+    "case_2": "/workspace/review-desk/reports/loan-case-2-swapped-meaning-refusal.json",
+    "case_3": "/workspace/review-desk/reports/loan-case-3-consent-withheld.json",
+    "case_3b": "/workspace/review-desk/reports/loan-case-3b-offline-unavailable.json",
+    "case_4": "/workspace/review-desk/reports/loan-case-4-other-exercise-return.json",
+    "drill": "/workspace/review-desk/reports/loan-drill-two-classes.json",
+    "modes": "/workspace/review-desk/reports/loan-transfer-modes.json"
+  },
+  "student_id": "S-1396"
+}

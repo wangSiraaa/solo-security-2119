@@ -1,0 +1,86 @@
+{
+  "case_id": "LOAN-MODES-A-B",
+  "chosen_scheme": "MODE_A_SEALED for the student's two exercises; MODE_B shown as the lightweight alternative for a both-version destination classroom",
+  "mode_a_sealed_physical": {
+    "checked_back_on_return": true,
+    "package_bytes": 1112,
+    "small_machine_vacates_slot": true,
+    "what_is_sealed": [
+      "minimal old-meaning word list",
+      "blank exercise frame",
+      "progress slice (no verbatim)"
+    ]
+  },
+  "mode_b_destination_replay": {
+    "lighter_than_sealed_package": true,
+    "loan_machine_carries_only_reference": true,
+    "no_cross_class_consent_refusal": {
+      "reason": "learner did not authorise cross-class replay",
+      "reference_audit": {
+        "audited_bytes": 206,
+        "learner_texts_checked": 2,
+        "verbatim_present": false
+      },
+      "verdict": "REFUSE_NO_CROSS_CLASS_CONSENT"
+    },
+    "old_meaning_reader_removed_refusal": {
+      "reason": "destination temporarily removed its old-meaning reader; the same class cannot open on the learner's behalf",
+      "reference_audit": {
+        "audited_bytes": 206,
+        "learner_texts_checked": 2,
+        "verbatim_present": false
+      },
+      "verdict": "REFUSE_OLD_MEANING_READER_MISSING"
+    },
+    "reference": {
+      "exercise_ids": [
+        "EX-1002-A",
+        "EX-1003-B"
+      ],
+      "format": "loan-reference/1",
+      "reference_only": true,
+      "slice_sha256": "797654dc0b082cda5f8b51fe77fc740b490b0ef2680a5ee9c314f10a11ed7fc4",
+      "student_id": "S-1396"
+    },
+    "reference_bytes": 206,
+    "replay_ok": {
+      "destination_wordlists": [
+        {
+          "list_id": "school-promised-2026Q4",
+          "path": "wordlists/school-promised-modern-2.1.0.json",
+          "sha256": "f385a749c920991c77dd3fbd81521e1a5bf1f1b635f9105104fbf79fb1907076",
+          "version": "2.1.0"
+        }
+      ],
+      "loan_machine_carried_only_reference": true,
+      "mode": "MODE_B_REPLAY",
+      "reference_audit": {
+        "audited_bytes": 206,
+        "learner_texts_checked": 2,
+        "verbatim_present": false
+      },
+      "rows": [
+        {
+          "egress_performed": false,
+          "exercise_id": "EX-1002-A",
+          "observed_canonical": "图像",
+          "original_canonical": "图像",
+          "replayed_original_meaning": true,
+          "status": "ok",
+          "word_id": "1002"
+        },
+        {
+          "egress_performed": false,
+          "exercise_id": "EX-1003-B",
+          "observed_canonical": "订正",
+          "original_canonical": "订正",
+          "replayed_original_meaning": true,
+          "status": "ok",
+          "word_id": "1003"
+        }
+      ],
+      "verdict": "REPLAY_OK"
+    }
+  },
+  "verdict": "PASS"
+}

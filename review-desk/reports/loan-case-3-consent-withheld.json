@@ -1,0 +1,107 @@
+{
+  "applicability_sheet": {
+    "applicable_exercises": [
+      "EX-1002-A"
+    ],
+    "cabinet_id": "mock-loan-cabinet",
+    "caller_contract": {
+      "contract_id": "caller/legacy-wordid-v1",
+      "entrypoint": "mojiao.native_legacy:resolve",
+      "external_lookup": "forbidden_in_school_mode",
+      "network_policy": "deny"
+    },
+    "conditions": {
+      "progress_slice_authorized": true,
+      "reader_offline_capable": true,
+      "reader_present": true,
+      "slot_available": true,
+      "student_consent_cross_class": false
+    },
+    "consent_record": {
+      "cross_class": false,
+      "progress_slice": true,
+      "recorded_by": "mock-loan-cabinet",
+      "student_id": "S-1396"
+    },
+    "order_id": "ORDER-3-CONSENT-WITHHELD",
+    "promised_old_ids": {
+      "1001": "安装",
+      "1002": "图像",
+      "1003": "订正"
+    },
+    "provenance": {
+      "archive_sha256": "1caee18ce6e68f4dc8335acf4c232b790a8e7c09a8031aa083fa7a9106f2e0f4",
+      "bundle_id": "qianzi-school-1.0.0",
+      "derived_from": "real installed classroom bundle",
+      "installed_caller_contract": "caller/legacy-wordid-v1",
+      "installed_entrypoint": "mojiao.native_legacy:resolve",
+      "manifest_key_id": "fictional-publisher-ed25519-2026Q4",
+      "manifest_sha256": "9c137ba44fee02e9415e1795cf7aeb3e121ee85ebf533c5bdf4b6f1e25439acf",
+      "old_ids_installed": [
+        "1001",
+        "1002",
+        "1003"
+      ],
+      "verify_ok": true,
+      "verify_report": {
+        "bundled_endorsements": [
+          {
+            "endorsement_id": "END-QIANZI-BRANCH-1396",
+            "ok": true,
+            "path": "endorsements/END-QIANZI-BRANCH-1396.json"
+          }
+        ],
+        "file_hashes_ok": true,
+        "manifest_signature_ok": true
+      }
+    },
+    "reader_classroom_id": "XIAN-GE-ROOM-01",
+    "reader_id": "R-OLD-ONLY",
+    "reader_install": "/workspace/classrooms/loans/reader-only-old-meaning",
+    "reader_wordlists": [
+      {
+        "list_id": "school-promised-2026Q4",
+        "path": "wordlists/school-promised-legacy-1.4.0.json",
+        "sha256": "d0ec97845829578ced454272b5677cb7a3bd78f17c5205548cf14f430b35ccd0",
+        "version": "1.4.0"
+      },
+      {
+        "list_id": "school-promised-2026Q4",
+        "path": "wordlists/school-promised-modern-2.2.0.json",
+        "sha256": "0369626dc29e8e874c723861a7b2701dedb238cbff0147a0a9a2ad46db68a594",
+        "version": "2.2.0"
+      }
+    ],
+    "refused_exercises": [],
+    "rows": [
+      {
+        "dictionary_version": "2.2.0",
+        "egress_performed": false,
+        "entrypoint": "mojiao.native_legacy:resolve",
+        "exercise_id": "EX-1002-A",
+        "observed_canonical": "图像",
+        "observed_status": "ok",
+        "original_canonical": "图像",
+        "reader_id": "R-OLD-ONLY",
+        "reopens_original_meaning": true,
+        "source_list": "school-promised-2026Q4",
+        "verdict": "REOPEN_ORIGINAL_MEANING",
+        "word_id": "1002"
+      }
+    ],
+    "student_id": "S-1396",
+    "verdict": "WITHHOLD_PENDING_RETURN"
+  },
+  "case_id": "LOAN-CASE-3-CONSENT-WITHHELD",
+  "seed": "same applicability sheet and usable reader, but learner consent changed to forbid cross-class",
+  "verdict": "WITHHOLD_PENDING_RETURN",
+  "withhold": {
+    "cabinet_id": "mock-loan-cabinet",
+    "handed_over_real_loan_machine": false,
+    "kept_for_return": true,
+    "order_id": "ORDER-3-CONSENT-WITHHELD",
+    "reason": "learner consent set to no-cross-class; counter still withholds the item",
+    "status": "WITHHELD_PENDING_RETURN",
+    "suggested_action": "close/refund the pending order; nothing leaves the counter"
+  }
+}

@@ -16,7 +16,9 @@ def cmd_demo(_args: argparse.Namespace) -> int:
 
     report = run_all()
     print(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True))
-    return 0 if report["school_acceptance_pass"] else 1
+    loan_ok = report.get("loan_migration", {}).get("cases", {}).get("case_1_real_read") == "PASS_REOPENED_ORIGINAL_MEANING"
+    drill_ok = report.get("loan_migration", {}).get("drill", {}).get("verdict") == "PASS"
+    return 0 if report["school_acceptance_pass"] and loan_ok and drill_ok else 1
 
 
 def cmd_verify_ledger(_args: argparse.Namespace) -> int:

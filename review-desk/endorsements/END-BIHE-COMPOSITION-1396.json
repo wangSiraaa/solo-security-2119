@@ -8,7 +8,7 @@
   "endorsement_id": "END-BIHE-COMPOSITION-1396",
   "entrypoint": "mojiao.compat_oldid:resolve",
   "functional_pass": true,
-  "git_commit": "8e9f6321a9023a6aff0d9ffc50631acafc114371",
+  "git_commit": "3e3c6c6bca6d5c1fa71b4aca789d7a3738d93f7a",
   "key_id": "fictional-publisher-ed25519-2026Q4",
   "re_review_triggers": [
     "mojiao/compat_oldid.py hash changes",
@@ -17,6 +17,6 @@
     "observed cabinet/egress behavior changes"
   ],
   "scope": "branch-only composition at recorded commit; reviewed component inheritance is separately recorded",
-  "signature": "YoEPwLpeJOSRG8FZvlwciH3f1OBU0Z6WOov9DBDWV7rPhyS69JgnaRKxHg5Gwg8L7+LbQZnnXKf+sgdo9KpXAA==",
+  "signature": "39IaDbWudIagcLxXpPUZegk6jhneS/Bok+60KADXnLXiAX78tTVlI/8LM2Fyp03jAB2WSD9Qr4JKbHqS3lmDCw==",
   "signature_algorithm": "Ed25519"
 }

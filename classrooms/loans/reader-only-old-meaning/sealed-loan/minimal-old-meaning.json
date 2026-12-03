@@ -1,0 +1,14 @@
+{
+  "format": "mojiao-legacy-wordtable/1",
+  "list_id": "loan-minimal-old-meaning",
+  "promised": true,
+  "publisher": "虚构·借机柜最小词表",
+  "version": "1.0.0-minimal",
+  "words": {
+    "1002": {
+      "card": "MINIMAL-1002",
+      "output": "图像",
+      "query": ""
+    }
+  }
+}

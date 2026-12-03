@@ -1,0 +1,30 @@
+{
+  "format": "progress-slice/1",
+  "slices": [
+    {
+      "completed_steps": [
+        1,
+        2
+      ],
+      "exercise_id": "EX-1002-A",
+      "steps": [
+        1,
+        2,
+        3
+      ],
+      "word_id": "1002"
+    },
+    {
+      "completed_steps": [
+        1
+      ],
+      "exercise_id": "EX-1003-B",
+      "steps": [
+        1,
+        2
+      ],
+      "word_id": "1003"
+    }
+  ],
+  "student_id": "S-1396"
+}

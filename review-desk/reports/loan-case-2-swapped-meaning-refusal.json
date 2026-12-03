@@ -1,0 +1,107 @@
+{
+  "applicability_sheet": {
+    "applicable_exercises": [],
+    "cabinet_id": "mock-loan-cabinet",
+    "caller_contract": {
+      "contract_id": "caller/legacy-wordid-v1",
+      "entrypoint": "mojiao.native_legacy:resolve",
+      "external_lookup": "forbidden_in_school_mode",
+      "network_policy": "deny"
+    },
+    "conditions": {
+      "progress_slice_authorized": true,
+      "reader_offline_capable": true,
+      "reader_present": true,
+      "slot_available": true,
+      "student_consent_cross_class": true
+    },
+    "consent_record": {
+      "cross_class": true,
+      "progress_slice": true,
+      "recorded_by": "mock-loan-cabinet",
+      "student_id": "S-1396"
+    },
+    "order_id": "ORDER-2-SWAPPED-MEANING",
+    "promised_old_ids": {
+      "1001": "安装",
+      "1002": "图像",
+      "1003": "订正"
+    },
+    "provenance": {
+      "archive_sha256": "1caee18ce6e68f4dc8335acf4c232b790a8e7c09a8031aa083fa7a9106f2e0f4",
+      "bundle_id": "qianzi-school-1.0.0",
+      "derived_from": "real installed classroom bundle",
+      "installed_caller_contract": "caller/legacy-wordid-v1",
+      "installed_entrypoint": "mojiao.native_legacy:resolve",
+      "manifest_key_id": "fictional-publisher-ed25519-2026Q4",
+      "manifest_sha256": "9c137ba44fee02e9415e1795cf7aeb3e121ee85ebf533c5bdf4b6f1e25439acf",
+      "old_ids_installed": [
+        "1001",
+        "1002",
+        "1003"
+      ],
+      "verify_ok": true,
+      "verify_report": {
+        "bundled_endorsements": [
+          {
+            "endorsement_id": "END-QIANZI-BRANCH-1396",
+            "ok": true,
+            "path": "endorsements/END-QIANZI-BRANCH-1396.json"
+          }
+        ],
+        "file_hashes_ok": true,
+        "manifest_signature_ok": true
+      }
+    },
+    "reader_classroom_id": "NEIGHBOR-NEW-READER",
+    "reader_id": "R-SWAPPED",
+    "reader_install": "/workspace/classrooms/loans/reader-same-number-different-meaning",
+    "reader_wordlists": [
+      {
+        "list_id": "school-promised-2026Q4",
+        "path": "wordlists/school-promised-2.3.0-diverted.json",
+        "sha256": "83c2bea966d19f33fa8b849f8049320989dc74407bae8c083bfa677288939f6f",
+        "version": "2.3.0-diverted"
+      }
+    ],
+    "refused_exercises": [
+      "EX-1002-A"
+    ],
+    "rows": [
+      {
+        "dictionary_version": "2.3.0-diverted",
+        "egress_performed": false,
+        "entrypoint": "mojiao.native_legacy:resolve",
+        "exercise_id": "EX-1002-A",
+        "observed_canonical": "铜像",
+        "observed_status": "ok",
+        "original_canonical": "图像",
+        "reader_id": "R-SWAPPED",
+        "reopens_original_meaning": false,
+        "source_list": "school-promised-2026Q4",
+        "verdict": "REFUSE_NEW_DEFINITION",
+        "word_id": "1002"
+      }
+    ],
+    "student_id": "S-1396",
+    "verdict": "REFUSE_NEW_DEFINITION"
+  },
+  "case_id": "LOAN-CASE-2-SAME-NUMBER-DIFFERENT-MEANING",
+  "explanation": "1002 still exists but the actually called word list resolves it to 铜像, not the practised 图像; old exercise content must not be attributed to the new definition.",
+  "row": {
+    "dictionary_version": "2.3.0-diverted",
+    "egress_performed": false,
+    "entrypoint": "mojiao.native_legacy:resolve",
+    "exercise_id": "EX-1002-A",
+    "observed_canonical": "铜像",
+    "observed_status": "ok",
+    "original_canonical": "图像",
+    "reader_id": "R-SWAPPED",
+    "reopens_original_meaning": false,
+    "source_list": "school-promised-2026Q4",
+    "verdict": "REFUSE_NEW_DEFINITION",
+    "word_id": "1002"
+  },
+  "seed": "only the installed word list is swapped for a same-number/different-meaning table",
+  "verdict": "REFUSE_NEW_DEFINITION_OLD_MEANING_NOT_REOPENABLE"
+}

@@ -17,7 +17,7 @@
     },
     {
       "path": "mojiao/config.py",
-      "sha256": "8f04c01640ce336f09971d0ffeaecceec0e7d4f54017f1e5d8b6e6b86779c75b"
+      "sha256": "dbc241e2e3baea6055c7b2eb9eff1282e31c88ae4a97eedcb43324461f24675d"
     },
     {
       "path": "mojiao/dictionary.py",
@@ -57,7 +57,7 @@
   "old_ids_still_pass": true,
   "promise_boundary": "Independent data update can add entries; only ids recognized by caller/legacy-wordid-v1 are addressable by the old classroom.",
   "sha256": "0369626dc29e8e874c723861a7b2701dedb238cbff0147a0a9a2ad46db68a594",
-  "signature": "tB0yfvYi99iZDJx6jGF8JXatZ6Nr6X5uhiQDwAs9nOaa/gC4iTqbUaDgdiOmfxjvg5eRhhJagPDCxWh7oFrBDw==",
+  "signature": "zT3TGvksuid6egOpw+FPCO7waOX/mjL9WVkieU7JPDohXTFoF3EZW9Hr8MmDACU8YROi4oXgi6LU/ThjsHjrDw==",
   "signature_algorithm": "Ed25519",
   "update_id": "WORDLIST-UPDATE-220-1396"
 }

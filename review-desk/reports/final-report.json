@@ -2,22 +2,22 @@
   "artifacts": {
     "bihe_sealed_bundle": {
       "archive": "/workspace/dist/bihe-sealed-review-1.0.0.tar.gz",
-      "archive_sha256": "454bdb04ced473f61b79e2848ef22d8173f6bc3a63e2d0612b9dfcb8ae32c92f",
+      "archive_sha256": "82c2dfd9fb55d66d24ca1e97ac9b729f923f17e624b4d312da68827a08fadfac",
       "bundle_id": "bihe-sealed-review-1.0.0",
       "directory": "/workspace/dist/bihe-sealed-review-1.0.0",
       "file_count": 16,
-      "manifest_sha256": "ae6e013ed2a9f82de4eaaba7fb84bddb0b306416a93e870a02e0d4b1c276fe48"
+      "manifest_sha256": "39cd5d5e3a8f0f92079d8975395e58bf6d938e254949798d54ee53fc7e20a0d2"
     },
     "endorsements": "/workspace/review-desk/endorsements",
     "install_dir": "/workspace/classrooms/xian-ge-room-01",
     "reports": "/workspace/review-desk/reports",
     "school_bundle": {
       "archive": "/workspace/dist/qianzi-school-1.0.0.tar.gz",
-      "archive_sha256": "9e8a32952dab2b2216061d0caf632e0b060cec56edb1bddfed08eee1b3a326a2",
+      "archive_sha256": "1caee18ce6e68f4dc8335acf4c232b790a8e7c09a8031aa083fa7a9106f2e0f4",
       "bundle_id": "qianzi-school-1.0.0",
       "directory": "/workspace/dist/qianzi-school-1.0.0",
       "file_count": 15,
-      "manifest_sha256": "68f97bbe72eb3a3c2316cb2bca6470e69557f6473ab7185a37d20d607aad5b02"
+      "manifest_sha256": "9c137ba44fee02e9415e1795cf7aeb3e121ee85ebf533c5bdf4b6f1e25439acf"
     }
   },
   "bihe_pass": true,
@@ -33,9 +33,104 @@
   "leaky_cabinet_events": 3,
   "leaky_verdict": "FUNCTIONAL_PASS_BUT_REFUSE_NO_EGRESS_OR_NON_DISCLOSURE_ENDORSEMENT",
   "ledger_chain": {
-    "head": "9cfe6e98e92d05223b01933a17b9f825f935c4bbb7bab06e0d6a005be202a250",
+    "head": "07efe90036f6525ec576a33bb13651e99ea9368d6ddaf6f0ee23bc565dae35c0",
     "ok": true,
-    "records": 8
+    "records": 100
+  },
+  "loan_migration": {
+    "cases": {
+      "case_1_real_read": "PASS_REOPENED_ORIGINAL_MEANING",
+      "case_2_swapped_meaning": "REFUSE_NEW_DEFINITION_OLD_MEANING_NOT_REOPENABLE",
+      "case_3_consent_withheld": "WITHHOLD_PENDING_RETURN",
+      "case_3b_offline_unavailable": "WITHHOLD_PENDING_RETURN",
+      "case_4_other_exercise_return": "PASS_BORROW_AND_RETURN_RECORDED"
+    },
+    "drill": {
+      "contact_gap_continued_offline": true,
+      "rescheduled_course": {
+        "class_id": "BIHE-CLASS-Y",
+        "course_id": "C-1003",
+        "new_slot": "loan-day-PM",
+        "original_slot": "loan-day-AM",
+        "reader_id": "R-OLD-ONLY",
+        "reason": "R-OLD-ONLY capacity 1 already booked; only old-meaning reader is contended"
+      },
+      "verbatim_left_scope": false,
+      "verdict": "PASS",
+      "which_copy_read_back": "R-OLD-ONLY"
+    },
+    "exercise": "cross-class-loan-cabinet-and-student-exercise-migration",
+    "exercises": [
+      {
+        "completed_steps": [
+          1,
+          2
+        ],
+        "exercise_id": "EX-1002-A",
+        "original_canonical": "图像",
+        "steps": [
+          1,
+          2,
+          3
+        ],
+        "word_id": "1002"
+      },
+      {
+        "completed_steps": [
+          1
+        ],
+        "exercise_id": "EX-1003-B",
+        "original_canonical": "订正",
+        "steps": [
+          1,
+          2
+        ],
+        "word_id": "1003"
+      }
+    ],
+    "modes_verdict": "PASS",
+    "reader_machines": {
+      "R-OFFLINE-UNAVAILABLE": {
+        "capacity": 1,
+        "classroom_id": "XIAN-GE-ROOM-01",
+        "offline_capable": false,
+        "source": "same reader marked not offline-capable"
+      },
+      "R-OLD-ONLY": {
+        "capacity": 1,
+        "classroom_id": "XIAN-GE-ROOM-01",
+        "offline_capable": true,
+        "source": "copy of real installation (legacy 1.4.0)"
+      },
+      "R-SEALED-LOAN": {
+        "capacity": 1,
+        "classroom_id": "XIAN-GE-ROOM-01",
+        "offline_capable": true,
+        "source": "copy sealed with minimal old-meaning word list"
+      },
+      "R-SECOND-SLOT": {
+        "capacity": 2,
+        "classroom_id": "XIAN-GE-ROOM-01",
+        "offline_capable": true,
+        "source": "copy with an extra free machine slot"
+      },
+      "R-SWAPPED": {
+        "capacity": 1,
+        "classroom_id": "NEIGHBOR-NEW-READER",
+        "offline_capable": true,
+        "source": "copy of real installation with diverted 2.3.0 word list"
+      }
+    },
+    "reports": {
+      "case_1": "/workspace/review-desk/reports/loan-case-1-real-read.json",
+      "case_2": "/workspace/review-desk/reports/loan-case-2-swapped-meaning-refusal.json",
+      "case_3": "/workspace/review-desk/reports/loan-case-3-consent-withheld.json",
+      "case_3b": "/workspace/review-desk/reports/loan-case-3b-offline-unavailable.json",
+      "case_4": "/workspace/review-desk/reports/loan-case-4-other-exercise-return.json",
+      "drill": "/workspace/review-desk/reports/loan-drill-two-classes.json",
+      "modes": "/workspace/review-desk/reports/loan-transfer-modes.json"
+    },
+    "student_id": "S-1396"
   },
   "mainline_observation_pass": true,
   "missing_wordlist_verdict": "FAIL_OFFLINE_DELIVERY_OLD_ID_COVERAGE",

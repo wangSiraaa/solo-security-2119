@@ -30,9 +30,9 @@
     "classroom packaging or installation"
   ],
   "endorsement_id": "END-MAIN-1396",
-  "git_commit": "06e4cb2cc91a22dbb680a1e41ae4436121c26a84",
+  "git_commit": "b14b2d8e18379989a57366bc7d62c628360eccca",
   "issued_for": "main reviewed resolver and its reviewed dictionary",
   "key_id": "fictional-publisher-ed25519-2026Q4",
-  "signature": "oV20xT7OQSFaZahKuJh/zcroqrTWd+KpMkNZ0s++OXG4wiF47rz7nGwabkRHaEAmZynQRaD7KXDYJ+KRKS7eCA==",
+  "signature": "dm88ai6QmPt6HKgRQ/tvobtc3hcFD6Jm8OnYFuG2U320z4VMH8nUDZS16EAa6DTDh+l47OiG1ELCAl9/ET4pBA==",
   "signature_algorithm": "Ed25519"
 }

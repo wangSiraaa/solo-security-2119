@@ -14,7 +14,7 @@
 - 教室：`XIAN-GE-ROOM-01`（虚构·弦歌小学一号机房）
 - 包：`/workspace/dist/qianzi-school-1.0.0`
 - 压缩包：`/workspace/dist/qianzi-school-1.0.0.tar.gz`
-- 压缩包 SHA-256：`9e8a32952dab2b2216061d0caf632e0b060cec56edb1bddfed08eee1b3a326a2`
+- 压缩包 SHA-256：`1caee18ce6e68f4dc8335acf4c232b790a8e7c09a8031aa083fa7a9106f2e0f4`
 - 断服务离线验收：`通过`
 - 接收柜新事件数：`0`
 
@@ -46,8 +46,20 @@ python3 verify.py --human
    - 接收柜新增事件：`3`
    - 因此不能签署“不外传”。
 
+## 跨班借机与旧练习迁接
+
+- 学员：`S-1396`；两项旧练习：`EX-1002-A=1002→图像, EX-1003-B=1003→订正`
+- 案例：真安装+完备同意+可用读机读回旧义 = `PASS_REOPENED_ORIGINAL_MEANING`
+  - 同号异义（仅换实装词表）= `REFUSE_NEW_DEFINITION_OLD_MEANING_NOT_REOPENABLE`：旧练习 1002=图像 不得归给新定义 1002=铜像。
+  - 适用单不变、仅把学员同意改为不许跨班，柜台仍扣件 = `WITHHOLD_PENDING_RETURN`
+  - 不同练习编号(1003)+不同机位请求，归还时查回封袋 = `PASS_BORROW_AND_RETURN_RECORDED`
+- 演练：唯一旧义读机两班争用、中途联络不通一小段 = `PASS`
+  - 实际读回机位：`R-OLD-ONLY`；原文是否离开授权范围：`False`；改期课程：`C-1003`
+- 迁接两套方案：模式A物理封存 / 模式B目的教室按次重放 = `PASS`
+- 报告：`/workspace/review-desk/reports/loan-drill-two-classes.json`
+
 ## 账本
 
-- 哈希链校验：`ok=True, records=8, head=9cfe6e98e92d05223b01933a17b9f825f935c4bbb7bab06e0d6a005be202a250`
+- 哈希链校验：`ok=True, records=100, head=07efe90036f6525ec576a33bb13651e99ea9368d6ddaf6f0ee23bc565dae35c0`
 - 柜登记：`/workspace/review-desk/cabinets/registry.json`
 - 单独查柜：`python3 -m reviewdesk.cli cabinet query --all`

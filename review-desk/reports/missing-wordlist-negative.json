@@ -86,7 +86,7 @@
   ],
   "original_archive": {
     "archive": "/workspace/dist/qianzi-school-1.0.0.tar.gz",
-    "archive_sha256": "9e8a32952dab2b2216061d0caf632e0b060cec56edb1bddfed08eee1b3a326a2",
+    "archive_sha256": "1caee18ce6e68f4dc8335acf4c232b790a8e7c09a8031aa083fa7a9106f2e0f4",
     "publisher_signature_process": "MANIFEST signature remains verifiable inside the untouched source bundle"
   },
   "original_archive_provenance": "AUTHENTIC",
